@@ -163,7 +163,6 @@ class UbInCallService : InCallService() {
         val call = CallManager.calls.value.firstOrNull { !it.isRinging } ?: return
         val info = CallManager.infos.value[call.number]
         val title = info?.displayName ?: call.number.ifEmpty { "Call" }
-        val person = Person.Builder().setName(title).setImportant(true).build()
         val notification = NotificationCompat.Builder(this, UbApp.CHANNEL_ONGOING)
             .setSmallIcon(R.drawable.ic_stat_call)
             .setContentTitle(title)
@@ -172,11 +171,7 @@ class UbInCallService : InCallService() {
             .setOngoing(true)
             .setOnlyAlertOnce(true)
             .setContentIntent(uiIntent())
-            .setStyle(
-                NotificationCompat.CallStyle.forOngoingCall(
-                    person, receiverIntent(CallActionReceiver.ACTION_HANGUP, 11)
-                )
-            )
+            .addAction(0, "Hang up", receiverIntent(CallActionReceiver.ACTION_HANGUP, 11))
             .build()
         notifySafely(ID_ONGOING, notification)
     }
@@ -184,8 +179,8 @@ class UbInCallService : InCallService() {
     private fun notifySafely(id: Int, notification: android.app.Notification) {
         try {
             NotificationManagerCompat.from(this).notify(id, notification)
-        } catch (_: SecurityException) {
-            // Notification permission not granted; the call itself still works.
+        } catch (_: Exception) {
+            // Notification permission missing or rejected; the call itself still works.
         }
     }
 

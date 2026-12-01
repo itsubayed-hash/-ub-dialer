@@ -10,6 +10,7 @@ All planned features are written. **Nothing has been compiled for Android or run
 
 - Pure Kotlin logic in `core/` (number cleaning, T9, feed parsing and validation, identity resolution, duration format) compiled with a local Kotlin compiler and passed a local check harness.
 - Workflow YAML parses.
+- A manual compile-style review of all Android Kotlin found one real bug (a call-style notification Android 12+ would reject); it was fixed. This review is not a substitute for a real build.
 
 ## NOT verified
 
@@ -34,8 +35,7 @@ All planned features are written. **Nothing has been compiled for Android or run
 
 ## Remaining tasks
 
-1. Review all Kotlin by hand for compile errors (in progress).
-2. Initialise git, commit.
+1. (Done) Manual review of Kotlin. 2. (Done) Local git commit.
 3. Publish to `itsubayed-hash/ub-dialer` (needs the owner to run `gh auth login`).
 4. Fix whatever the first CI build reports, repeat until green.
 5. Test on a real phone and update this file.
