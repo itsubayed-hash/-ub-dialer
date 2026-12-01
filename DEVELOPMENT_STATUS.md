@@ -1,6 +1,6 @@
 # Development status
 
-Last updated: 2026-12-01
+Last updated: 2026-12-01 (evening)
 
 ## Summary
 
@@ -31,7 +31,7 @@ All planned features are written. **Nothing has been compiled for Android or run
 - Contact add and edit open Android's own contact editor.
 - No instrumented or UI tests, no Room migration tests yet.
 - Release signing key not provided; release builds are unsigned until the owner supplies one.
-- Not yet published: the GitHub CLI token in this environment is invalid.
+- Not yet published: the repository is `https://github.com/itsubayed-hash/-ub-dialer` (leading hyphen is intentional). The cloud session that wrote the code was refused push access (the Claude GitHub App is not installed on it), so the first push, and therefore the first CI build, still has to happen from the owner's machine.
 
 ## Remaining tasks
 

@@ -22,7 +22,7 @@ class HttpsFetcher(private val maxBytes: Int = 25 * 1024 * 1024) {
             conn.connectTimeout = 15_000
             conn.readTimeout = 30_000
             conn.instanceFollowRedirects = true
-            conn.setRequestProperty("User-Agent", "UB-Dialer/0.1 (open-source dialer; +https://github.com/itsubayed-hash/ub-dialer)")
+            conn.setRequestProperty("User-Agent", "UB-Dialer/0.1 (open-source dialer; +https://github.com/itsubayed-hash/-ub-dialer)")
             etag?.let { conn.setRequestProperty("If-None-Match", it) }
             lastModified?.let { conn.setRequestProperty("If-Modified-Since", it) }
 

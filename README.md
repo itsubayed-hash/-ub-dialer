@@ -52,7 +52,7 @@ Termux cannot run the Android SDK reliably. The simplest route is to let GitHub 
 ```
 pkg install git gh
 gh auth login          # follow the prompts in your browser; never paste tokens into chat
-git clone https://github.com/itsubayed-hash/ub-dialer
+git clone https://github.com/itsubayed-hash/-ub-dialer
 ```
 
 Then open the Actions tab on GitHub and download the APK artifact as described above.

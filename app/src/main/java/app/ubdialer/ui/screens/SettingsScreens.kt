@@ -294,7 +294,7 @@ fun AboutScreen() {
             UbLogo(48.dp)
             Column { Text("UB Dialer", style = MaterialTheme.typography.headlineMedium); Text("Version ${BuildConfig.VERSION_NAME}", style = MaterialTheme.typography.bodySmall) }
         }
-        Text("A free, private phone app with honest caller ID. Licensed under Apache-2.0. Source: github.com/itsubayed-hash/ub-dialer", style = MaterialTheme.typography.bodyMedium)
+        Text("A free, private phone app with honest caller ID. Licensed under Apache-2.0. Source: github.com/itsubayed-hash/-ub-dialer", style = MaterialTheme.typography.bodyMedium)
         SectionHeader("Data and library credits")
         Text("• libphonenumber (Google, Apache-2.0) for number parsing and validation.\n• teleph0ne-spam-list (ODbL 1.0) and PH Scam DB (MIT) for downloadable spam lists. See Spam database for details.\n• Spam lists are community data and may be wrong. UB Dialer never claims a number is confirmed spam.", style = MaterialTheme.typography.bodyMedium)
     }
