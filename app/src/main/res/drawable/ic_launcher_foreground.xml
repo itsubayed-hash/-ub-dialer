@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Original UB Dialer mark: open cyan ring around a "UB" monogram. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- ring, open at the top right -->
+    <path
+        android:pathData="M54,24 A30,30 0 1 0 80,39"
+        android:strokeWidth="3"
+        android:strokeColor="#35D0FF"
+        android:strokeLineCap="round" />
+    <!-- U -->
+    <path
+        android:pathData="M37,41 L37,56 A7,7 0 0 0 51,56 L51,41"
+        android:strokeWidth="4.5"
+        android:strokeColor="#EAF6FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- B -->
+    <path
+        android:pathData="M59,41 L59,67 M59,41 L65,41 A6.5,6.5 0 0 1 65,54 L59,54 M59,54 L66,54 A6.5,6.5 0 0 1 66,67 L59,67"
+        android:strokeWidth="4.5"
+        android:strokeColor="#EAF6FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
